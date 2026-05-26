@@ -1,0 +1,18 @@
+{
+  "date_column": "date",
+  "target_column": "target",
+  "input_columns": [
+    "temperature",
+    "humidity",
+    "pressure"
+  ],
+  "forecast_horizon": 7,
+  "output_folder": "config/output",
+  "model": {
+    "type": "LightGBMModel",
+    "lags": 14,
+    "lags_past_covariates": 14,
+    "output_chunk_length": 7,
+    "random_state": 42
+  }
+}
